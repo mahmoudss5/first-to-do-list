@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>TO DO LIST</title>
+</head>
+<body class="bg-slate-200">
+    <nav class="bg-orange-400 p-4 text-center text-white font-bold text-2xl text-[40px]">
+        <h1>TO DO LIST</h1>
+    </nav>
+    
+    <div class="pl-10 bg-white w-[1100px] h-[550px] m-auto mt-20 rounded-lg">
+        <h1 class="pt-4 text-orange-400 font-bold text-[30px] text-center mt-10 underline">Track ALL Your Tasks</h1>
+        <input id="taskInput" type="text" placeholder="Add a new task" class="pl-10 w-[800px] h-[40px] m-auto mt-10 rounded-lg border-2 border-orange-400 p-2">
+    <button class="bg-green-400 text-white w-[100px] h-[40px] m-auto mt-10 rounded-lg border-2 border-green-400 p-2 hover:bg-orange-500 hover:shadow-lg" id="addTask"> Add </button>
+    <button class="bg-red-600 text-white w-[100px] h-[40px] m-auto mt-10 rounded-lg border-2 border-red-400 p-2 hover:bg-orange-500 hover:shadow-lg" id="clearAll">Clear All</button> 
+
+    <ul id="tasklist" class="mt-7 mr-20 border-l-4 border-green-500 rounded-md p-4 ">
+    
+    </ul>
+</div>
+
+    <script  src="script.js"></script>
+</body>
+</html>
